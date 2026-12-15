@@ -15,7 +15,7 @@ export function LegalDocument({
       <main className="legal-main" id="main" data-theme="light">
         <article className="legal-content">
           <h1>{title}</h1>
-          <p className="legal-updated">Last Updated: [Date]</p>
+          <p className="legal-updated">Last Updated: December 15th 2026</p>
           {children}
         </article>
       </main>
