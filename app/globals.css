@@ -255,12 +255,9 @@ transform:scaleY(-1)}
 pointer-events:none}
 .phone{
   position:relative;
-  width:300px;
-  height:649.6px;
-  border:9.6px solid #666;
-  border-radius:38.4px;
-  overflow:hidden;
-  background:var(--ink);
+  width:319.2px;
+  height:668.8px;
+  max-width:none;
 flex:none}
 .phone-stage>.phone{
   position:absolute;
@@ -276,198 +273,6 @@ z-index:0}
 z-index:0}
 .phone-stage .phone-center{
 z-index:1}
-.phone-screen{
-  width:300.185px;
-  height:650px;
-  position:absolute;
-  top:0;
-  left:0;
-  overflow:hidden;
-  background:var(--ink);
-  color:var(--paper);
-text-align:left}
-.phone-screen img{
-max-width:none}
-.phone-status{
-  height:38.424px;
-  position:relative;
-font:600 10.89px/14.097px Arial,sans-serif}
-.phone-time{
-  position:absolute;
-  left:20px;
-  top:9.77px;
-  width:43.23px;
-  text-align:center;
-color:#edeae1}
-.phone-notch{
-  position:absolute;
-  width:124.877px;
-  height:26.416px;
-  top:-1.6px;
-left:87.65px}
-.phone-status-icons{
-  position:absolute;
-  left:218.92px;
-  top:15.21px;
-  width:61.959px;
-height:10.406px}
-.phone-nav{
-  height:38.424px;
-position:relative}
-.phone-back{
-  position:absolute;
-  width:7.6px;
-  height:14px;
-  left:19px;
-top:12px}
-.phone-menu{
-  position:absolute;
-  width:19.212px;
-  height:19.212px;
-  right:12.81px;
-  top:9.61px;
-transform:rotate(-90deg)}
-.phone-identity{
-  position:absolute;
-  left:19.212px;
-  top:89.655px;
-  display:flex;
-  gap:25.616px;
-align-items:center}
-.phone-avatar{
-  width:80.049px;
-height:80.049px}
-.phone-rating{
-  display:flex;
-  flex-direction:column;
-gap:1.601px}
-.phone-score{
-  font-size:25.616px;
-  line-height:32.02px;
-  font-weight:600;
-letter-spacing:-.2562px}
-.phone-stars{
-  width:89.655px;
-height:12.808px}
-.phone-rating p{
-  font-size:11.207px;
-  line-height:19.212px;
-color:#f6f7f2}
-.phone-name{
-  position:absolute;
-  top:182.512px;
-  left:19.212px;
-width:261.761px}
-.phone-name h3{
-  font-size:32.02px;
-  line-height:32.02px;
-  letter-spacing:-.3202px;
-text-wrap:nowrap}
-.phone-name p{
-  margin-top:3.202px;
-  font-size:11.207px;
-  line-height:16.01px;
-color:var(--secondary)}
-.phone-vett{
-  margin-top:12.808px;
-  width:261.761px;
-  height:38.424px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  border:1.601px solid transparent;
-  border-radius:16px;
-  background:linear-gradient(100deg,#474332,#453230) padding-box,linear-gradient(100deg,var(--yellow),var(--red)) border-box;
-  font-size:12.81px;
-  font-weight:700;
-line-height:12.808px}
-.phone-tabs{
-  position:absolute;
-  top:297.78px;
-  left:19.212px;
-  width:261.761px;
-  display:flex;
-  justify-content:space-between;
-  padding:12.808px 6.404px;
-  border-bottom:.8px solid #333;
-  font-size:11.207px;
-line-height:16.01px}
-.phone-tabs:after{
-  content:'';
-  position:absolute;
-  bottom:0;
-  left:0;
-  width:55.234px;
-  height:1.601px;
-background:var(--paper)}
-.phone-reviews{
-  position:absolute;
-  left:19.212px;
-  top:344.212px;
-width:261.761px}
-.phone-review{
-  padding:9.606px 0 19.212px;
-  border-bottom:.8px solid #333;
-  display:flex;
-  flex-direction:column;
-gap:12.808px}
-.phone-review p{
-  font-size:11.207px;
-  line-height:16.01px;
-color:var(--secondary)}
-.phone-review .phone-stars{
-flex:none}
-.phone-votes{
-  display:flex;
-  gap:25.616px;
-  padding-top:6.404px;
-  align-items:center;
-  font-size:11.207px;
-  line-height:16.01px;
-color:var(--secondary)}
-.phone-votes span{
-  display:flex;
-  gap:3.202px;
-align-items:center}
-.phone-votes img{
-  width:19.212px;
-height:19.212px}
-.phone-votes .down{
-transform:rotate(180deg)}
-.phone-bottom{
-  position:absolute;
-  bottom:0;
-  left:0;
-  right:0;
-  padding-top:12.808px;
-  background:var(--ink);
-border-top:.8px solid #333}
-.phone-bottom-icons{
-  height:32.02px;
-  display:flex;
-  align-items:flex-start;
-  justify-content:space-between;
-padding:0 12.808px}
-.phone-bottom-icons>img{
-  width:19.212px;
-  height:19.212px;
-margin-inline:22px}
-.phone-bottom-icons>img:last-child{
-  width:15.379px;
-  height:15.379px;
-margin-inline:18px}
-.phone-home-indicator{
-  height:27.217px;
-position:relative}
-.phone-home-indicator:after{
-  content:'';
-  position:absolute;
-  bottom:6.4px;
-  left:96.86px;
-  width:107.266px;
-  height:4.002px;
-  background:var(--paper);
-border-radius:100px}
 .phrase-slot{
   position:absolute;
   z-index:3;
@@ -941,11 +746,8 @@ padding-left:calc(24px + env(safe-area-inset-left,0px))}
   .phone-stage .phone-right{
   transform:translateX(220px) rotate(5deg)}
 }
-/* Figma's phone strokes sit outside the 300px screen. */
 .hero{
 overflow:hidden}
-.phone{
-box-sizing:content-box}
 .phone-stage>.phone{
   left:290.4px;
 top:-9.6px}
@@ -953,10 +755,6 @@ top:-9.6px}
 top:54.4px}
 .phone-stage .phone-right{
 top:46.4px}
-.phone-notch{
-display:none}
-.phone-status-icons,.phone-back,.phone-menu{
-filter:brightness(0) invert(.88)}
 .hiring-grid{
 justify-content:start}
 .hiring-illustration .phone{

@@ -3,7 +3,7 @@
 import Image from "next/image";
 
 export type StoreClickDetail = {
-  store: "app-store" | "google-play";
+  store: "app-store";
   placement: "hero" | "hiring";
 };
 
@@ -16,7 +16,7 @@ export function StoreLinks({ placement }: { placement: StoreClickDetail["placeme
 
   return (
     <div className="store-links" aria-label="Get the app">
-      {(["app-store", "google-play"] as const).map(store => (
+      {(["app-store"] as const).map(store => (
         <button className="store-button" type="button" key={store} data-store={store} data-placement={placement}
           aria-label={store === "app-store" ? "Download on the App Store" : "Get it on Google Play"}
           onClick={() => handleClick(store)}>

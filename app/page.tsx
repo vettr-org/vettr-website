@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import { PhonePreview } from "@/components/phone-preview";
 import { PhraseCycler } from "@/components/phrase-cycler";
 import { StoreLinks } from "@/components/store-links";
 import { SiteFooter } from "@/components/site-footer";
@@ -12,8 +11,8 @@ export default function Home() {
   <div className="hero-copy"><p className="eyebrow">Good work. Bad coworkers. Real perspectives.</p><h1 id="hero-heading">You’ve got the resumé,<br />they’ve got the stories.</h1>
    <div className="body-copy"><p>The people who know your work best were right there with you.</p><p>Your colleagues, managers, and teammates have seen how you show up, handle the hard stuff,<br /> and make things happen. Their perspective says more than a job title ever could.</p></div><StoreLinks placement="hero" />
   </div>
-  <div className="phone-stage" role="img" aria-label="Three previews of the Worked With app, showing a coworker profile and reviews">
-   <PhonePreview className="phone-left" /><PhonePreview className="phone-right" /><PhonePreview className="phone-center" />
+  <div className="phone-stage" role="img" aria-label="Three previews of the Worked With app, showing coworker search, a profile with reviews, and writing a review">
+   <Image className="phone phone-left" src="/assets/screenshot-3.png" width={958} height={2007} alt="" unoptimized /><Image className="phone phone-right" src="/assets/screenshot-2.png" width={958} height={2007} alt="" unoptimized /><Image className="phone phone-center" src="/assets/screenshot-1.png" width={958} height={2007} alt="" unoptimized />
    <PhraseCycler />
 
   </div>
@@ -28,7 +27,7 @@ export default function Home() {
  </div></section>
  <section className="hiring" data-theme="dark" aria-labelledby="hiring-heading"><div className="container hiring-grid">
   <div className="hiring-copy"><p className="eyebrow">For the hiring managers</p><h2 id="hiring-heading">Anyone can interview well. Eventually, they have to do the work.</h2><div className="body-copy"><p>The resumé checks out. The interview went great. But what’s it like to share a deadline with them?</p><p>Hear from the people who’ve been on their team—not just the references they handpicked.</p><p>Find out who you’re hiring before you send the offer.</p></div><StoreLinks placement="hiring" /></div>
-  <div className="hiring-illustration" role="img" aria-label="Worked With app preview showing a professional profile with colleague reviews"><PhonePreview className="" /></div>
+  <div className="hiring-illustration" role="img" aria-label="Worked With app preview showing a professional profile with colleague reviews"><Image className="phone" src="/assets/screenshot-1.png" width={958} height={2007} alt="" unoptimized /></div>
  </div></section>
  <section className="contact-cta" data-theme="light" aria-labelledby="contact-heading"><div className="container"><h2 id="contact-heading">Let’s take this offline...</h2><p>Questions, feedback, partnership ideas? We’d like to hear them.</p><Link className="gradient-button" href="/contact">Contact us</Link></div></section>
 </main>
